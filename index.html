@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Deflano</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Background Animasi -->
+    <div id="liquid-bg"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">DezZ</div>
+            <nav>
+                    <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="glass hero-content">
+            <img src="../image/DeflanoProfile.jpg" alt="Foto Profil" class="hero-img" />
+            <h1>Halo Saya <span>Deflano Revada..</span></h1>
+            <p>Mahasiswa Teknik Informatika Di Udinus yang tertarik pada bidang Web Development.</p>
+            <button class="btn" id="learnMoreBtn">Pelajari Lebih Lanjut</button>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2>Project Terbaru</h2>
+        <div class="portfolio-grid">
+            <div class="glass card">
+                <img src="../Image/Kalkulator.png" alt="Project 1">
+                <h3>Project 1</h3>
+                <p>Website yang menyediakan fitur Kalkulator</p>
+            </div>
+            <div class="glass card">
+                <img src="../image/Penghitung_umur.png" alt="Project 2">
+                <h3>Project 2</h3>
+                <p>Website untuk menghitung Umur</p>
+            </div>
+            <div class="glass card">
+                <img src="../image/Web_to-do_list.png" alt="Project 3">
+                <h3>Project 3</h3>
+                <p>To-do List</p>
+            </div>
+            <div class="glass card">
+                <img src="../image/Website_E-commers.png" alt="Project 4">
+                <h3>Project 4</h3>
+                <p>Website E-commers kecil-kecilan</p>
+            </div>
+            <div class="glass card">
+                <img src="../image/Web_Perusahaan.png" alt="Project 5">
+                <h3>Project 5</h3>
+                <p>Website untuk mengelola Perusahaan kecil</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Hubungi Saya</h2>
+        <br>
+        <form class="glass contact-form">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" rows="5" required></textarea>
+            <button type="submit" class="btn">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Deflanorevque </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
